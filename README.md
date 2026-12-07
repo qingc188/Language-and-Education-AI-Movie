@@ -6,7 +6,7 @@
 
 # 一 选题与叙事设计
 
-> AI动画短片《同一句晚安》（The Same Goodnight)的构思，源起于我们对口音的语言意识形态（language ideologies about accent）的一个设想：如果一家公司真的把口音当作招聘指标，会发生什么？故事设在 2035 年，主人公Kai去一家公司应聘，整场面试由 AI 系统完成。公司把 AI 识别出来的口音当成录取的重要指标。语音转写和拒绝录取的结果出现在同一个屏幕上，转写的正确说明kai的口音不影响沟通，但并不符合公司的偏好。
+AI动画短片《同一句晚安》（The Same Goodnight)的构思，源起于我们对口音的语言意识形态（language ideologies about accent）的一个设想：如果一家公司真的把口音当作招聘指标，会发生什么？故事设在 2035 年，主人公Kai去一家公司应聘，整场面试由 AI 系统完成。公司把 AI 识别出来的口音当成录取的重要指标。语音转写和拒绝录取的结果出现在同一个屏幕上，转写的正确说明kai的口音不影响沟通，但并不符合公司的偏好。
 
 面试结束后，Kai依次路过咖啡店、公交站和公寓门厅，听见不同的人用不同的口音互道晚安。选择“Good Night”作为本片线索是因为它虽然是一句稀松平常的话，却承载着人最朴素的真情实感。后来kai的母亲打来电话询问面试的事，对他说“I know that voice anywhere.”。片尾以一种超现实主义的手法，依次响起街坊们说晚安的声音回扣晚安这一线索，这也是片名的由来——不同的口音，却承载着相同的温情。Kai在面试里因为“不合格”的口音丢掉了一次机会，但也正是一个人的口音才构成了这个人的自身。
 
@@ -130,9 +130,31 @@
 
 # 六 制作感受与反思
 
-本次制作过程重，我们认为最费时间的是判断一条限制该不该写进提示词。写得太少，模型会替我决定车的行驶方向、角色朝向。写得太多，模型对于真正重要的动作容易被次要信息或反向提示所稀释。不同要求还可能互相牵制，例如既要求保持参考图构图，又要求把相机移到人物另一侧。我们总结下来，应该先确定每镜最重要的动作，再明确机位、画面方位与必须承接的细节。
+本次制作过程中，我们认为最费时间的是判断一条限制该不该写进提示词。写得太少，模型会替我决定车的行驶方向、角色朝向。写得太多，模型对于真正重要的动作容易被次要信息或反向提示所稀释。不同要求还可能互相牵制，例如既要求保持参考图构图，又要求把相机移到人物另一侧。我们总结下来，应该先确定每镜最重要的动作，再明确机位、画面方位与必须承接的细节。
 
 另一个感受是，返工时先判断问题出在哪一层，可以节省试错。车在画面里从一开始就出现在错误区域，应该先改首帧和路径约束。人物站位没变，换机位后街道透视却没变，就要补新方向的空间参考。只有落脚时机接不上时，先看是否能调整切点，再决定要不要重做整个镜头。
 
 做口音主题时，我们应该更在意用动画的声音来讲清故事。比如面试段要让观众听懂 Kai 的回答，再看见面试系统怎样评价他的口音。街坊的晚安要各自保留说话节奏，母亲认出声音的那句则需要让演员的反应晚半拍。这些声音的先后和停顿与画面一样，需要逐条判断。
+
+**七 参考资料**
+
+**（一）电影与纪录片参考**
+
+Alvarez, L., & Kolker, A. (Directors). (1987). American tongues \[Documentary film\]. Center for New American Media.
+
+Hooper, T. (Director). (2010). The king’s speech \[Film\]. See-Saw Films, Bedlam Productions.
+
+Jonze, S. (Director). (2013). Her \[Film\]. Annapurna Pictures.
+
+Peele, J. (Director). (2017). Get out \[Film\]. Blumhouse Productions, QC Entertainment, Monkeypaw Productions.
+
+Riley, B. (Director). (2018). Sorry to bother you \[Film\]. Annapurna Pictures, Significant Productions, MACRO.
+
+**（二）文献参考**
+
+Feng, S., Halpern, B. M., Kudina, O., & Scharenborg, O. (2024). Towards inclusive automatic speech recognition. Computer Speech & Language, 84, Article 101567. [doi:10.1016/j.csl.2023.101567](https://doi.org/10.1016/j.csl.2023.101567)
+
+Hofmann, V., Kalluri, P. R., Jurafsky, D., & King, S. (2024). AI generates covertly racist decisions about people based on their dialect. Nature, 633, 147–154. [doi:10.1038/s41586-024-07856-5](https://doi.org/10.1038/s41586-024-07856-5)
+
+Spence, J. L., Hornsey, M. J., Stephenson, E. M., & Imuta, K. (2024). Is your accent right for the job? A meta-analysis on accent bias in hiring decisions. Personality and Social Psychology Bulletin, 50(3), 371–386. [doi:10.1177/01461672221130595](https://doi.org/10.1177/01461672221130595)
 
